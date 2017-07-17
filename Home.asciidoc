@@ -1,3 +1,5 @@
 Welcome to the httpd-vhost-conf-list wiki!
 
-Here's the result: ![Preview](https://ibb.co/dQCBEa)
+Here's the result:
+
+image::https://preview.ibb.co/mtj2LF/httpd_vhost_conf.png[Preview]
