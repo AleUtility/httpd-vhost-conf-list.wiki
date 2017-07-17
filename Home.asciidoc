@@ -2,4 +2,4 @@ Welcome to the httpd-vhost-conf-list wiki!
 
 Here's the result:
 
-image::https://preview.ibb.co/mtj2LF/httpd_vhost_conf.png[Preview]
+image::https://image.ibb.co/fhNp0F/httpd_vhost_conf.png[Preview]
